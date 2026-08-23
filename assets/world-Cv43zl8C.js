@@ -1,4 +1,4 @@
-import{i as Cc,r as Pc,w as sr}from"./index-mh80MlG4.js";/**
+import{i as Cc,r as Pc,w as sr}from"./index-DFAyNwAF.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
